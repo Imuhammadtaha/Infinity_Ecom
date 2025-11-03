@@ -1,0 +1,16 @@
+const marketOwnerSchema = {
+  name: "string",
+  email: "string",
+  password: "string",
+  phone: "number",
+  address: "string",
+  profilePicURL: "string",
+  role: "boss",
+  isFlagged: ["string"],
+  isPromoted: ["string"],
+  isDownVoted: ["string"],
+  isDeleted: ["string"],
+  isVerified: ["string"],
+  isBanned: ["strinf"],
+  createdAt: "timestamps",
+};
